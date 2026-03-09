@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#334155;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    margin:12px;
+    text-decoration:none;
+}
+
+.songs{
+    display:flex;
+    justify-content:space-around;
+    margin:40px;
+}
+
+.card{
+    background:#1e293b;
+    width:220px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+button{
+    margin-top:10px;
+    padding:10px;
+    background:#22c55e;
+    color:white;
+    border:none;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:10px;
+}
